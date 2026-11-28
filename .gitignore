@@ -9,3 +9,6 @@ airbnb/_prod_profiles/
 !pyproject.toml
 !uv.lock
 set-env.sh
+.devcontainer/
+_course_resources/
+
