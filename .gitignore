@@ -11,4 +11,5 @@ airbnb/_prod_profiles/
 set-env.sh
 .devcontainer/
 _course_resources/
+.python-version
 
