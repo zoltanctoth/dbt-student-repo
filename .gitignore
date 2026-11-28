@@ -1,0 +1,11 @@
+*
+!.gitignore
+!.github/
+!.github/**
+!airbnb/
+!airbnb/**
+airbnb/package-lock.yml
+airbnb/_prod_profiles/
+!pyproject.toml
+!uv.lock
+set-env.sh
