@@ -5,7 +5,7 @@
 !airbnb/
 !airbnb/**
 airbnb/package-lock.yml
-airbnb/_prod_profiles/
+airbnb/_prod_profiles/.user.yml
 !pyproject.toml
 !uv.lock
 set-env.sh
