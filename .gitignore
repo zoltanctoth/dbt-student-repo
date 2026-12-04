@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+pyrightconfig.json
+
+# connections
+.connections/
+.ci-connections/
+python/connections.py
+
+# DBT
+airbnb/target/
+airbnb/dbt_packages/
+airbnb/logs/
+airbnb/profiles.yml
+
+
+# Secrets / Private Keys
+*.p8
+snowflake_key.p8
+dbt/snowflake_key.p8
+
+# Dagster
+dagster_home/
+.dagster/
+dagster/dagster_project/connections.py
+# Liquibase
+liquibase/*.log
+
+# Environment files
+.env
+*.env
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config
+!config.yaml
+!config.yaml.example
+
+# Git hooks are now tracked in .githooks/
+# Don't ignore .githooks/ directory
+
+
+# Local developer identity (per-developer, never committed — copy from local_user.yml.example)
+config/local_user.yml
+config/local_user.yaml
+
+
+.claude/
+.github/agents/
+.github/prompts/
+.github/skills/
+.github/copilot-instructions.md
+docs/COPILOT_GUIDE.md
+dbt/.user.yml
+dbt/package-lock.yml
