@@ -3,7 +3,7 @@ airbnb:
     prod:
       account: '{{ env_var("SNOWFLAKE_ACCOUNT")}}'
       database: AIRBNB
-      private_key_path: '{{ env_var("KEY_PATH")}}'
+      PRIVATE_KEY : '{{ env_var("KEY_PATH")}}'
       role: TRANSFORM
       schema: 'DBT_{{ env_var("DBT_ENV_NAME")  | upper | trim }}'
       threads: 1
