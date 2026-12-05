@@ -29,7 +29,7 @@ env:
 
 jobs:
   build:
-    if: github.repository == 'zoltanctoth/complete-dbt-bootcamp-zero-to-hero'
+    if: github.repository == 'RamakantDixit/dbt-student-repo'
     name: ${{ matrix.python-version == '3.13' && format('dbt full build ({0})', matrix.python-version) || format('dbt debug ({0})', matrix.python-version) }}
     runs-on: ${{ matrix.runs-on }}
     strategy:

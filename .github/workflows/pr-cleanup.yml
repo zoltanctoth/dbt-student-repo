@@ -17,7 +17,7 @@ jobs:
     name: Drop dev schemas for merged PR
     if: >-
       github.event.pull_request.merged == true &&
-      github.repository != 'zoltanctoth/complete-dbt-bootcamp-zero-to-hero'
+      github.repository != 'RamakantDixit/dbt-student-repo'
     runs-on: ubuntu-latest
     env:
       SNOWFLAKE_ACCOUNT:      "${{ secrets.SNOWFLAKE_ACCOUNT }}"

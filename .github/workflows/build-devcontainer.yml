@@ -17,11 +17,11 @@ on:
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_NAME: ${{ github.repository }}/dbt-bootcamp-devcontainer
+  IMAGE_NAME: ${{ github.repository }}/dbt-student-repo
 
 jobs:
   build-and-push:
-    if: github.repository == 'zoltanctoth/complete-dbt-bootcamp-zero-to-hero'
+    if: github.repository == 'RamakantDixit/dbt-student-repo'
     runs-on: ubuntu-latest
     permissions:
       contents: read
