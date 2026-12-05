@@ -1,6 +1,6 @@
 airbnb:
   outputs:
-    prod:
+    dev:
       account: '{{ env_var("SNOWFLAKE_ACCOUNT")}}'
       database: AIRBNB
       private_key : '{{ env_var("PRIVATE_KEY")}}'
@@ -10,4 +10,4 @@ airbnb:
       type: snowflake 
       user: '{{ env_var("DBT_USER")}}'
       warehouse: COMPUTE_WH
-  target: prod
+  target: dev
