@@ -1,0 +1,17 @@
+version: 2
+
+sources:
+- name: airbnb
+  schema: raw
+  tables:
+      - name: listings
+        identifier: raw_listings
+
+      - name: hosts
+        identifier: raw_hosts
+    
+      - name: reveiws
+        identifier: RAW_REVIEWS
+
+
+

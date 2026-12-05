@@ -1,0 +1,13 @@
+airbnb:
+  outputs:
+    prod:
+      account: '{{ env_var("SNOWFLAKE_ACCOUNT")}}'
+      database: AIRBNB
+      private_key_path: '{{ env_var("KEY_PATH")}}'
+      role: TRANSFORM
+      schema: 'DBT_{{ env_var("DBT_ENV_NAME")  | upper | trim }}'
+      threads: 1
+      type: snowflake
+      user: '{{ env_var("DBT_USER")}}'
+      warehouse: COMPUTE_WH
+  target: prod
