@@ -30,7 +30,7 @@ models:
     versions: 
       - v: 1
         defined_in: dim_host_cleansed
-        deprecation_date: 2026-12-12
+        deprecation_date: 2025-12-12
       - v: 2
         defined_in: dim_host_cleansed_V2
         deprecation_date: 2027-12-12

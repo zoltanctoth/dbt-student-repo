@@ -9,7 +9,7 @@ as(Select * from {{ref('src_listing')}})
 Select 
         LISTING_ID,
         LISTING_URL,
-        LISTING_NAME AS LISTING_NAME_1,
+        LISTING_NAME,
         ROOM_TYPE,
         CASE WHEN MINIMUM_NIGHTS =0 THEN 1
         ELSE MINIMUM_NIGHTS

@@ -8,7 +8,7 @@
 With src_host AS
 (select * from {{ref('src_Host')}})
 SELECT
-        HOST_IDXXXXX,
+        HOST_ID,
        NVL(HOST_NAME,'anonymous') HOST_NAME,
         IS_SUPERHOST,
         HOST_CREATED_AT,
