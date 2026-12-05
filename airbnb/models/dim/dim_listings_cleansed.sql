@@ -18,5 +18,6 @@ Select
         REPLACE(price_str,'$')::NUMBER(10,2)
         AS PRICE_STR,
         CREATED_AT,
-        UPDATED_AT
+        UPDATED_AT,
+        GETDATE() SYSTEM_DATE
 FROM   src_listing 
