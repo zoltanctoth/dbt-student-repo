@@ -20,9 +20,8 @@ jobs:
     env:
       SNOWFLAKE_ACCOUNT:      "${{ secrets.SNOWFLAKE_ACCOUNT }}"
       DBT_USER:               "${{ secrets.DBT_USER }}"
-      PRIVATE_KEY: |
-        ${{ secrets.PRIVATE_KEY }}
-      PRIVATE_KEY_PASSPHRASE: "${{ secrets.PRIVATE_KEY_PASSPHRASE }}"
+      PRIVATE_KEY: "${{ secrets.SNOWFLAKE_PVT_KEY }}"
+      DBT_ENV_NAME: "PROD"
 
     steps:
       - uses: actions/checkout@v6
