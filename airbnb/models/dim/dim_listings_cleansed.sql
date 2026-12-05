@@ -19,5 +19,5 @@ Select
         AS PRICE_STR,
         CREATED_AT,
         UPDATED_AT,
-        GETDATE() SYSTEM_DATE
+        GETDATE() SYSTEM_DATES
 FROM   src_listing 
