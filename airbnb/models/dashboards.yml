@@ -1,0 +1,16 @@
+exposures:
+  - name: executive_dashboard
+    label: Executive Dashboard
+    type: dashboard
+    maturity: low
+    url: https://d9617b6f.us1a.app.preset.io/dashboard/p/yXk41y6WRde/
+    description: Executive Dashboard about Airbnb listings and hosts
+
+
+    depends_on:
+      - ref('dim_listings_with_hosts')
+      - ref('mart_fullmoon_reviews')
+
+    owner:
+      name: Paul Sirena
+      email: paul.sirena@foriowa.org

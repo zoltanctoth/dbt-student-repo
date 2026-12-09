@@ -1,0 +1,61 @@
+[0m21:45:53.781776 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74acbc9c7a10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74acbe2796d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74acbb5a7c50>]}
+
+
+============================== 21:45:53.867031 | 696b474a-4290-44a5-9905-223da7a9c4ff ==============================
+[0m21:45:53.867031 [info ] [MainThread]: Running with dbt=1.11.7
+[0m21:45:53.868187 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'target_path': 'None', 'version_check': 'True', 'profiles_dir': '/home/vscode/.dbt', 'quiet': 'False', 'indirect_selection': 'eager', 'debug': 'False', 'write_json': 'True', 'log_cache_events': 'False', 'fail_fast': 'False', 'printer_width': '80', 'use_experimental_parser': 'False', 'no_print': 'None', 'send_anonymous_usage_stats': 'True', 'log_format': 'default', 'cache_selected_only': 'False', 'invocation_command': 'dbt init --skip-profile-setup airbnb', 'log_path': 'logs', 'use_colors': 'True', 'empty': 'None', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'warn_error': 'None', 'introspect': 'True'}
+[0m21:45:53.951766 [info ] [MainThread]: Creating dbt configuration folder at /home/vscode/.dbt
+[0m21:45:53.953746 [debug] [MainThread]: Starter project path: /opt/venv/lib/python3.13/site-packages/dbt/include/starter_project
+[0m21:45:53.963122 [info ] [MainThread]: 
+Your new dbt project "airbnb" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m21:45:53.967896 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 0.270934, "process_in_blocks": "42808", "process_kernel_time": 0.68466, "process_mem_max_rss": "128212", "process_out_blocks": "33688", "process_user_time": 4.002553}
+[0m21:45:53.968571 [debug] [MainThread]: Command `dbt init` succeeded at 21:45:53.968419 after 0.27 seconds
+[0m21:45:53.969111 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74acbb4b03e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74acbb4fd370>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74acbb4c8c00>]}
+[0m21:45:53.969829 [debug] [MainThread]: Flushing usage events
+[0m21:45:54.059077 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:50:43.117159 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71e1deb9fb60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71e1e06c0050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71e1ddb979d0>]}
+
+
+============================== 18:50:43.134054 | 29e593ef-3d20-4686-b033-f5aa16d846d6 ==============================
+[0m18:50:43.134054 [info ] [MainThread]: Running with dbt=1.11.7
+[0m18:50:43.134903 [debug] [MainThread]: running dbt with arguments {'quiet': 'False', 'indirect_selection': 'eager', 'debug': 'False', 'write_json': 'True', 'warn_error': 'None', 'use_experimental_parser': 'False', 'static_parser': 'True', 'version_check': 'True', 'empty': 'None', 'log_format': 'default', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'target_path': 'None', 'profiles_dir': '/home/vscode/.dbt', 'cache_selected_only': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'printer_width': '80', 'no_print': 'None', 'invocation_command': 'dbt source freshness', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'partial_parse': 'True', 'use_colors': 'True'}
+[0m18:50:43.135664 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /workspaces/dbt_course/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m18:50:43.137365 [debug] [MainThread]: Resource report: {"command_name": "freshness", "command_success": false, "command_wall_clock_time": 0.119756274, "process_in_blocks": "56432", "process_kernel_time": 0.373356, "process_mem_max_rss": "104268", "process_out_blocks": "16", "process_user_time": 2.000476}
+[0m18:50:43.138116 [debug] [MainThread]: Command `dbt source freshness` failed at 18:50:43.137974 after 0.12 seconds
+[0m18:50:43.138690 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71e1ddb5de00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71e1dda61c70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71e1dd998380>]}
+[0m18:50:43.139229 [debug] [MainThread]: Flushing usage events
+[0m18:50:43.174368 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:24:26.342451 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71d8deca7b60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71d8e07cc050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71d8ddbcb9d0>]}
+
+
+============================== 21:24:26.354351 | 0f7e2f1e-85b6-4b48-a10c-286125740a71 ==============================
+[0m21:24:26.354351 [info ] [MainThread]: Running with dbt=1.11.7
+[0m21:24:26.355076 [debug] [MainThread]: running dbt with arguments {'profiles_dir': '/home/vscode/.dbt', 'log_format': 'default', 'write_json': 'True', 'indirect_selection': 'eager', 'no_print': 'None', 'warn_error': 'None', 'printer_width': '80', 'target_path': 'None', 'use_colors': 'True', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'debug': 'False', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'partial_parse': 'True', 'log_path': 'logs', 'log_cache_events': 'False', 'version_check': 'True', 'quiet': 'False', 'cache_selected_only': 'False', 'empty': 'None', 'invocation_command': 'dbt docs generate', 'fail_fast': 'False', 'use_experimental_parser': 'False'}
+[0m21:24:26.355593 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /workspaces/dbt_course/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m21:24:26.356806 [debug] [MainThread]: Resource report: {"command_name": "generate", "command_success": false, "command_wall_clock_time": 0.08911113, "process_in_blocks": "56456", "process_kernel_time": 0.355997, "process_mem_max_rss": "104284", "process_out_blocks": "8", "process_user_time": 1.995594}
+[0m21:24:26.357369 [debug] [MainThread]: Command `dbt docs generate` failed at 21:24:26.357265 after 0.09 seconds
+[0m21:24:26.357784 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71d8ddba5e00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71d8ddc61c70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71d8ddaa0380>]}
+[0m21:24:26.358186 [debug] [MainThread]: Flushing usage events
+[0m21:24:26.398435 [debug] [MainThread]: An error was encountered while trying to flush usage events
