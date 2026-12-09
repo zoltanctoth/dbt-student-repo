@@ -28,6 +28,7 @@ SELECT
     10,
     2
   ) AS price,
+  psrice_str,
   created_at,
   updated_at
 FROM
