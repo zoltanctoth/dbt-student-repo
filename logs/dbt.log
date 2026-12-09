@@ -1,0 +1,195 @@
+[0m12:55:34.836253 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019E66F97230>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019E65B34E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019E6927BC50>]}
+
+
+============================== 12:55:34.866400 | 9e613b5b-81d1-4ff4-a170-7cd09a3e6c0b ==============================
+[0m12:55:34.866400 [info ] [MainThread]: Running with dbt=1.11.7
+[0m12:55:34.867101 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Evi-i\\.dbt', 'invocation_command': 'dbt init --skip-profile-setup airbnb', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m12:55:34.961418 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\Evi-i\.dbt
+[0m12:55:34.964053 [debug] [MainThread]: Starter project path: C:\Users\Evi-i\Documents\course\.venv\Lib\site-packages\dbt\include\starter_project
+[0m12:55:34.995502 [info ] [MainThread]: 
+Your new dbt project "airbnb" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m12:55:34.996573 [debug] [MainThread]: Command `dbt init` succeeded at 12:55:34.996450 after 0.51 seconds
+[0m12:55:34.996843 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019E69380180>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019E693879B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019E691C78A0>]}
+[0m12:55:34.997118 [debug] [MainThread]: Flushing usage events
+[0m12:55:35.425890 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:46:53.314362 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024403EA34D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000244052E7ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000244052E7890>]}
+
+
+============================== 11:46:53.319949 | e1814309-88ad-430f-b973-1181a31ad04e ==============================
+[0m11:46:53.319949 [info ] [MainThread]: Running with dbt=1.11.7
+[0m11:46:53.320553 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Evi-i\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m11:46:53.320885 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\Evi-i\Documents\course\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m11:46:53.321721 [debug] [MainThread]: Command `dbt run` failed at 11:46:53.321619 after 0.17 seconds
+[0m11:46:53.321988 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024405309BA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002440632C5F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024405173350>]}
+[0m11:46:53.322242 [debug] [MainThread]: Flushing usage events
+[0m11:46:53.734684 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:30:05.381050 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F20E0A34D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F2104B3ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F2104B3890>]}
+
+
+============================== 23:30:05.389674 | 001d1ccb-8a9a-435a-941a-85f8d86d07be ==============================
+[0m23:30:05.389674 [info ] [MainThread]: Running with dbt=1.11.7
+[0m23:30:05.390995 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': '_prod_profiles', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug --profiles-dir _prod_profiles', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m23:30:05.440082 [info ] [MainThread]: dbt version: 1.11.7
+[0m23:30:05.440666 [info ] [MainThread]: python version: 3.13.7
+[0m23:30:05.441068 [info ] [MainThread]: python path: C:\Users\Evi-i\Documents\course\.venv\Scripts\python.exe
+[0m23:30:05.441407 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m23:30:05.441748 [info ] [MainThread]: Using profiles dir at _prod_profiles
+[0m23:30:05.442118 [info ] [MainThread]: Using profiles.yml file at _prod_profiles\profiles.yml
+[0m23:30:05.442553 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Evi-i\Documents\course\dbt_project.yml
+[0m23:30:05.442806 [info ] [MainThread]: Configuration:
+[0m23:30:05.443008 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m23:30:05.443397 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m23:30:05.443659 [info ] [MainThread]: Required dependencies:
+[0m23:30:05.443917 [debug] [MainThread]: Executing "git --help"
+[0m23:30:05.507265 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:30:05.507769 [debug] [MainThread]: STDERR: "b''"
+[0m23:30:05.508111 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:30:05.508505 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m23:30:05.508994 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m23:30:05.509334 [info ] [MainThread]: dbt looked for a profiles.yml file in _prod_profiles\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m23:30:05.509704 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\Evi-i\Documents\course\dbt_project.yml> not found
+
+[0m23:30:05.510889 [debug] [MainThread]: Command `dbt debug` failed at 23:30:05.510722 after 0.50 seconds
+[0m23:30:05.511378 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F2104D2FD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F2105303B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F20F3778A0>]}
+[0m23:30:05.511903 [debug] [MainThread]: Flushing usage events
+[0m23:30:06.027749 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:30:45.742396 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EE1C2334D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EE1D67FED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EE1D67F890>]}
+
+
+============================== 23:30:45.746339 | d38bfd31-1194-4a37-a7a6-4d92310f210b ==============================
+[0m23:30:45.746339 [info ] [MainThread]: Running with dbt=1.11.7
+[0m23:30:45.746848 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': '_prod_profiles', 'invocation_command': 'dbt debug --profiles-dir _prod_profiles', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m23:30:45.768187 [info ] [MainThread]: dbt version: 1.11.7
+[0m23:30:45.768784 [info ] [MainThread]: python version: 3.13.7
+[0m23:30:45.769066 [info ] [MainThread]: python path: C:\Users\Evi-i\Documents\course\.venv\Scripts\python.exe
+[0m23:30:45.769293 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m23:30:45.769545 [info ] [MainThread]: Using profiles dir at _prod_profiles
+[0m23:30:45.769750 [info ] [MainThread]: Using profiles.yml file at _prod_profiles\profiles.yml
+[0m23:30:45.769941 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Evi-i\Documents\course\dbt_project.yml
+[0m23:30:45.770158 [info ] [MainThread]: Configuration:
+[0m23:30:45.770382 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m23:30:45.770601 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m23:30:45.770801 [info ] [MainThread]: Required dependencies:
+[0m23:30:45.771018 [debug] [MainThread]: Executing "git --help"
+[0m23:30:45.806460 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:30:45.806824 [debug] [MainThread]: STDERR: "b''"
+[0m23:30:45.807107 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:30:45.807383 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m23:30:45.807668 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m23:30:45.807881 [info ] [MainThread]: dbt looked for a profiles.yml file in _prod_profiles\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m23:30:45.808154 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\Evi-i\Documents\course\dbt_project.yml> not found
+
+[0m23:30:45.808730 [debug] [MainThread]: Command `dbt debug` failed at 23:30:45.808645 after 0.18 seconds
+[0m23:30:45.808974 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EE1D6A2FD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EE1E6D03B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EE1D5178A0>]}
+[0m23:30:45.809224 [debug] [MainThread]: Flushing usage events
+[0m23:30:46.163351 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:36:43.529607 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027E97D834D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027E9A1A3ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027E9A1A3890>]}
+
+
+============================== 23:36:43.534140 | eee0621c-e0b2-40c7-bcfa-e702f170a0b8 ==============================
+[0m23:36:43.534140 [info ] [MainThread]: Running with dbt=1.11.7
+[0m23:36:43.534712 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': '_prod_profiles', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug --profiles-dir _prod_profiles', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m23:36:43.556912 [info ] [MainThread]: dbt version: 1.11.7
+[0m23:36:43.557285 [info ] [MainThread]: python version: 3.13.7
+[0m23:36:43.557781 [info ] [MainThread]: python path: C:\Users\Evi-i\Documents\course\.venv\Scripts\python.exe
+[0m23:36:43.558127 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m23:36:43.558462 [info ] [MainThread]: Using profiles dir at _prod_profiles
+[0m23:36:43.558788 [info ] [MainThread]: Using profiles.yml file at _prod_profiles\profiles.yml
+[0m23:36:43.559086 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Evi-i\Documents\course\dbt_project.yml
+[0m23:36:43.559433 [info ] [MainThread]: Configuration:
+[0m23:36:43.559771 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m23:36:43.560086 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m23:36:43.560400 [info ] [MainThread]: Required dependencies:
+[0m23:36:43.560791 [debug] [MainThread]: Executing "git --help"
+[0m23:36:43.593376 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:36:43.593859 [debug] [MainThread]: STDERR: "b''"
+[0m23:36:43.594237 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:36:43.594548 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m23:36:43.595106 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m23:36:43.595566 [info ] [MainThread]: dbt looked for a profiles.yml file in _prod_profiles\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m23:36:43.595923 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\Evi-i\Documents\course\dbt_project.yml> not found
+
+[0m23:36:43.596616 [debug] [MainThread]: Command `dbt debug` failed at 23:36:43.596528 after 0.35 seconds
+[0m23:36:43.596868 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027E9A1C2FD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027E9A2203B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027E990638A0>]}
+[0m23:36:43.597140 [debug] [MainThread]: Flushing usage events
+[0m23:36:44.003969 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:37:11.560964 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D057C134D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D05A02FED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D05A02F890>]}
+
+
+============================== 23:37:11.569184 | 5fcb4123-b4f8-44b4-994f-ea9066f0daee ==============================
+[0m23:37:11.569184 [info ] [MainThread]: Running with dbt=1.11.7
+[0m23:37:11.569873 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': '_prod_profiles', 'invocation_command': 'dbt debug --profiles-dir _prod_profiles', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m23:37:11.601227 [info ] [MainThread]: dbt version: 1.11.7
+[0m23:37:11.601752 [info ] [MainThread]: python version: 3.13.7
+[0m23:37:11.602038 [info ] [MainThread]: python path: C:\Users\Evi-i\Documents\course\.venv\Scripts\python.exe
+[0m23:37:11.602281 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m23:37:11.602587 [info ] [MainThread]: Using profiles dir at _prod_profiles
+[0m23:37:11.603247 [info ] [MainThread]: Using profiles.yml file at _prod_profiles\profiles.yml
+[0m23:37:11.603627 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Evi-i\Documents\course\dbt_project.yml
+[0m23:37:11.603893 [info ] [MainThread]: Configuration:
+[0m23:37:11.604117 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m23:37:11.604526 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m23:37:11.604797 [info ] [MainThread]: Required dependencies:
+[0m23:37:11.605050 [debug] [MainThread]: Executing "git --help"
+[0m23:37:11.654532 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:37:11.654896 [debug] [MainThread]: STDERR: "b''"
+[0m23:37:11.655169 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:37:11.655451 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m23:37:11.655804 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m23:37:11.656081 [info ] [MainThread]: dbt looked for a profiles.yml file in _prod_profiles\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m23:37:11.656360 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\Evi-i\Documents\course\dbt_project.yml> not found
+
+[0m23:37:11.656929 [debug] [MainThread]: Command `dbt debug` failed at 23:37:11.656844 after 0.25 seconds
+[0m23:37:11.657189 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D05A052FD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D05A0B03B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D058EF78A0>]}
+[0m23:37:11.657452 [debug] [MainThread]: Flushing usage events
+[0m23:37:12.111479 [debug] [MainThread]: An error was encountered while trying to flush usage events
