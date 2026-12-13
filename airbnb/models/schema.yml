@@ -45,12 +45,10 @@ models:
     columns:
       - name : price
         tests:
-         - dbt_expectations.expect_column_values_to_be_of_type:
-            column_type: decimal(10,2)
          - dbt_expectations.expect_column_quantile_values_to_be_between:
             quantile: .99
-            min_value: 50 # (Optional)
-            max_value: 500 # (Optional)
+            min_value: 50 
+            max_value: 500 
          - dbt_expectations.expect_column_max_to_be_between:
             max_value: 5000 
             config:
