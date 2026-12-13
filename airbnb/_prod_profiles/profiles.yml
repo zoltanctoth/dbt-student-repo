@@ -1,0 +1,19 @@
+airbnb:
+  target: prod
+  outputs:
+    dev:
+      type: databricks
+      catalog: airbnb_ws
+      schema: dev
+      host: "{{ env_var('DBT_HOST') }}"
+      http_path: "{{ env_var('DBT_HTTP_PATH') }}"
+      token: "{{ env_var('DBT_ACCESS_TOKEN') }}"
+      threads: 4
+    prod:
+      type: databricks
+      catalog: airbnb_ws
+      schema: prod
+      host: "{{ env_var('DBT_HOST') }}"
+      http_path: "{{ env_var('DBT_HTTP_PATH') }}"
+      token: "{{ env_var('DBT_ACCESS_TOKEN') }}"
+      threads: 4
