@@ -1,0 +1,36 @@
+name: Prod deploy (on merge to main / manual)
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  build:
+    name: Production deps and build
+    if: github.repository != 'zoltanctoth/complete-dbt-bootcamp-zero-to-hero'
+    runs-on: ubuntu-latest
+    env:
+      DBT_HOST:         "${{ secrets.DBT_HOST }}"
+      DBT_HTTP_PATH:    "${{ secrets.DBT_HTTP_PATH }}"
+      DBT_ACCESS_TOKEN: "${{ secrets.DBT_ACCESS_TOKEN }}"
+    steps:
+      - uses: actions/checkout@v6
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+          cache-dependency-glob: "pyproject.toml"
+      - run: uv python install 3.13
+      - run: uv sync
+      - run: cd airbnb && uv run dbt deps --profiles-dir _prod_profiles --target prod
+      - run: cd airbnb && uv run dbt build --profiles-dir _prod_profiles --target prod
+      - name: Upload prod target as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: prod-target
+          path: airbnb/target/
+          retention-days: 90
