@@ -14,6 +14,7 @@ SELECT LISTING_ID,
        END AS minimum_nights,
        HOST_ID, 
        REPLACE(price_str, '$') :: NUMBER(10,2) AS PRICE,
+       PRICE_STR, 
        CREATED_AT, 
        UPDATED_AT
   FROM src_listings
