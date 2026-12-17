@@ -1,0 +1,1 @@
+select * from {{ ref ('dim_hosts_cleansed')}} where len(host_name) >35
