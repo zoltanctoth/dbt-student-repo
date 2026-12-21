@@ -1,0 +1,20 @@
+version: 2
+
+
+exposures: 
+  - name: executive_dashboard
+    label: Executive Dashboard
+    type: dashboard
+    maturity: low
+    url : https://3d4843f7.us1a.app.preset.io/dashboard/p/xpgaGA8ePyQ/
+    description : Executive dashboard about airbnb listings and hosts
+
+    depends_on: 
+      - ref('dim_listings_with_hosts')
+      - ref('mart_fullmoon_reviews')
+      - ref('dim_listings_cleansed')
+      - ref('dim_hosts_cleansed')
+
+    owner:
+      name: Lakshay Mangal
+      email: lakshaymangal51@gmail.com

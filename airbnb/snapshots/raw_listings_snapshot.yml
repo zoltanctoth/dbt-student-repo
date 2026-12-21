@@ -1,0 +1,17 @@
+  snapshots:
+    - name: scd_raw_listings
+      relation: source('airbnb','listings')
+      config:
+        unique_key: id
+        updated_at: updated_at
+        strategy: timestamp
+        hard_deletes: invalidate
+        
+        #by default dbt ignores hard_deletes
+        # starting from dbt 1.9 there is a new_record method for hard_deletes which will create new column is_deleted
+        # and set it to true 
+
+        # there are 2 other 2 startegies also 1) check- dbt closely monitors those columns 
+        #and if there is any change,  it will create a new record for every affected record
+
+        #2)for super advanced dbt- user : create your own checks using macros and use those checks to monitor for changes
