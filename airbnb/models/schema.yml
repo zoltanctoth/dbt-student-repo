@@ -33,6 +33,21 @@ models:
           - positive_values
 
   - name : dim_hosts_cleansed
+    versions: 
+      - v: 1
+        defined_in: dim_hosts_cleansed
+        deprecation_date: 2026-01-01
+      - v: 2
+        columns: 
+          - include: '*'
+            exclude: [host_name]
+          - name: host_name
+            description: The name of the host (N/A if not available)
+            data_type: string
+            constraints: 
+              - type: not_null
+        defined_in: dim_hosts_cleansed_v2
+    latest_version: 1
     description : Cleansed table which contains all the host details
     config:
       contract:
@@ -51,12 +66,14 @@ models:
           - unique
           - not_null
       - name : host_name
-        description: The actual name of all the host
+        description: The actual name of all the hosts
         data_type: string
         constraints :
           - type : not_null
         data_tests :
           - not_null
+          - dbt_expectations.expect_column_value_lengths_to_be_between:
+              max_value: 50
       - name : is_superhost
         description: '{{ doc ("dim_hosts_cleansed__is_superhost") }}'
         data_type: string
@@ -71,6 +88,29 @@ models:
         description: The date at which the listing was first created by the host
         data_type : timestamp
 #4 built in data tests in dbt - unique, not null, accepted_values,relationships
+  - name: dim_listings_with_hosts
+    tests: 
+      - dbt_expectations.expect_table_row_count_to_equal_other_table:
+          arguments:
+            compare_model: source('airbnb','listings')
+    columns:
+      - name: price
+        tests:
+          - dbt_expectations.expect_column_values_to_be_of_type:
+              column_type: number
+          - dbt_expectations.expect_column_quantile_values_to_be_between:
+              quantile: .99
+              min_value: 50
+              max_value: 500
+              description : >
+                              This is a dbt generic data test from the 
+                              dbt_expectations package. It checks whether the 99th percentile
+                              (0.99 quantile) of the price column falls between 50 and 500.
+          - dbt_expectations.expect_column_max_to_be_between:
+              max_value: 5000
+              config: 
+                severity: warn
+    
   - name : fct_reviews
     columns:
       - name : listing_id

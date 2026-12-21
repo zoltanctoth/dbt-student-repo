@@ -23,6 +23,9 @@ clean-targets:         # directories to be removed by `dbt clean`
   - "target"
   - "dbt_packages"
 
+flags:
+  fail_fast: true
+
 
 # Configuring models
 # Full documentation: https://docs.getdbt.com/docs/configuring-models
@@ -45,8 +48,13 @@ models:
       +materialized: table
     src:
       +materialized: ephemeral
+    fct:
+      +tags: ['fact']
 
 data_tests:
   +store_failures: true
   +schema : _test_failures
 # +schema would create the test failures audit files in this schema instead of the default one
+
+vars:
+  user_name: 'Default user name for this project'

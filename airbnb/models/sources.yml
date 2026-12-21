@@ -4,10 +4,26 @@ sources:
     tables:
       - name: listings
         identifier: raw_listings
+        columns: 
+          - name: room_type
+            tests:
+              - dbt_expectations.expect_column_distinct_count_to_equal:
+                  value: 4
+          - name: price
+            tests:
+              - dbt_expectations.expect_column_values_to_match_regex:
+                  regex: "^\\\\$[0-9][0-9\\\\.]+$"
+        # we need to use 4 backslashes because snowfWlake is converting 2 backslashes to 1 to we need 4 
 
       - name: hosts
         identifier: raw_hosts
-      
+        columns:
+          - name: is_superhost
+            tests: 
+              - dbt_expectations.expect_column_values_to_be_in_set:
+                  value_set: ['f','t']
+                  row_condition: "is_superhost is not null"
+  
       - name: reviews
         identifier: raw_reviews
         config:
