@@ -1,0 +1,8 @@
+snapshots:
+    - name: scd_raw_host
+      relation: source('airbnb','hosts')
+      config:
+        unique_key: Id
+        updated_at: updated_at
+        strategy: timestamp
+        hard_deletes: invalidate
