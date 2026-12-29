@@ -1,0 +1,8 @@
+packages:
+  - name: elementary
+    package: elementary-data/elementary
+    version: 0.26.1
+  - name: dbt_utils
+    package: dbt-labs/dbt_utils
+    version: 1.4.2
+sha1_hash: 5ca4a42a8ea1b20605fb5edf1ffd748de373c9bf
