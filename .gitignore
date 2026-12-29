@@ -1,0 +1,6 @@
+
+# dbt
+airbnb/profiles.yml
+airbnb/target/
+airbnb/logs/
+airbnb/dbt_packages/
